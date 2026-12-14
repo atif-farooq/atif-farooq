@@ -32,7 +32,6 @@ With **6+ years** of professional software engineering experience (5+ years at E
 **Backend Developer + Full Stack Software Engineer · 5 years**
 
 ![SaaS](https://img.shields.io/badge/Type-SaaS-blue)
-![SaaS](https://img.shields.io/badge/Type-Multi_Tenant_SaaS_Enterprise-blue)
 ![Multi-Tenant](https://img.shields.io/badge/Architecture-Multi_Tenant-EF3B2D)
 ![Enterprise](https://img.shields.io/badge/System-Enterprise-blue)
 ![REST API](https://img.shields.io/badge/API-REST-success)
